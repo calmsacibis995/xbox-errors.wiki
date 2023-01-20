@@ -1,4 +1,4 @@
-4 - Bootloader - RAM check failed. 
+04 - Bootloader - RAM check failed. 
 
 This error is triggered by the bootloader and as a result does not display an error code on screen. You will see the Xbox rebooting and flashing red and green lights (FRAG).
 
