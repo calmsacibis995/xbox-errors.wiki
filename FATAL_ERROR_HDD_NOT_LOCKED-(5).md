@@ -1,3 +1,3 @@
-5 - xboxkrnl - Hard drive not locked.
+05 - xboxkrnl - Hard drive not locked.
 
 If you have not replaced your Xbox’s BIOS via a modchip/TSOP flash, then your HDD needs to be locked using a special password that is generated based on your Xbox’s EEPROM, which is unique per each individual Xbox. Microsoft designed it this way to prevent people from being able to plug the drive into a computer and have access to its contents and thus hacking it. Although the Xbox uses a different filesystem than MSWin, it wasn't difficult for people to access the partitions.
