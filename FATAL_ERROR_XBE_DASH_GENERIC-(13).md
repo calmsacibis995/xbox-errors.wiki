@@ -1,0 +1,3 @@
+13 - xboxkrnl - Dashboard launch fail (due to missing/bad key, or anything else that would prevent it from running) and the dashboard didn't specify why it failed.
+
+This can be caused by a kernel version issue but is a lot less common in recent years. Make sure you’re running the latest kernel. If you’re using a softmod, make sure your dashboard and softmod files are installed correctly. It is recommended to use JCRocky5’s Xbox Softmodding Tool as your softmod installer, if you’re using something else currently. If you are receiving this error only when launching games, try deleting E:, if it exists.
