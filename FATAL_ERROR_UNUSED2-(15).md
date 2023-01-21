@@ -1,0 +1,1 @@
+Just like error 03, this is a placeholder/unused error.
