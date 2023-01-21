@@ -1,0 +1,3 @@
+14 - dashboard (xboxdash.xbe) - Error loading dashboard (dashboard generic error)
+
+Similar to Error Code 13. This can also result from changing names of files or messing with files on the HDD without knowing the repercussions. A common cause is from changing the boot orders or names of startup files on the HDD. It can also happen when you are rebuilding your HDD with a Slayer CD and the power was cut, or if your DVD drive is going bad when attempting to load a disc that uses PBL, such as Hexen.
